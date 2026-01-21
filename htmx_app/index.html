@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HTMX Table Demo</title>
+
+  <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 10px;
+    }
+
+    th, td {
+      padding: 8px;
+      border-bottom: 1px solid #ddd;
+      text-align: left;
+    }
+
+    th a {
+      color: black;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .pagination button {
+      padding: 5px 10px;
+      margin-right: 4px;
+      border: 1px solid #ccc;
+      background: white;
+      cursor: pointer;
+    }
+
+    .pagination button.active {
+      background: #007bff;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>HTMX Data Table</h1>
+  <div id="table-container"
+       hx-get="/htmx/table"
+       hx-trigger="load">
+  </div>
+</body>
+</html>
